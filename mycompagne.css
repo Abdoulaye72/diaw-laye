@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --light-blue: #dee3f4;
+    --blue: #00368c;
+    --blue-hover: #00368c; 
+    --light-grey: #d8d8d8;
+    --mid-grey: #989898;
+    --drak-grey: #626262;
+    --orange: #ff9700;
+    --light-orange: #ffcb80;
+    --white: #ffffff;
+    --red: #951313;
+    --green: #348b34;
+}
+
+body {
+    font-family: roboto, sans-serif;
+    color: var(--drak-grey);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.wrapper {
+    width: 100%;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+h1, h2, h3, h4, h5, h6,{
+    color: var(--blue);
+
+}   
+
+#black door waar{
+    backgound-color: var(--blue);
+    color: var(--white);
+    height: 80px;
+}
+
+#mainfooter{
+    backgound-color: var(--blue);
+    color: var(--white);
+    margin-top: auto;
+}
+
+@media screen and(min-width: 576px) {
+        .wrapper{
+            width: 540px;
+        }
+}
+
+@media screen and(main-width:768px) {
+    .wrapper{
+        width: 720px;
+    }
+    
+    
+}
+
